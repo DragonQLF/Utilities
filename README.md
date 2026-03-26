@@ -6,7 +6,7 @@ A comprehensive desktop utility application that combines system monitoring, med
 [![Tauri](https://img.shields.io/badge/Tauri-2.0-blue)](https://v2.tauri.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 
-![Windows Utility Dashboard](./assets/mockup.png)
+![Windows Utility Dashboard](./assets/dashboard.webp)
 
 ## Features
 
