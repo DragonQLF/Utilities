@@ -1,0 +1,17 @@
+# Bundled binaries (managed by user)
+src-tauri/binaries/
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+dist/
+
+# Tauri build output
+src-tauri/target/
+
+# Misc
+tsconfig.tsbuildinfo
+.vs/
+.claude/
